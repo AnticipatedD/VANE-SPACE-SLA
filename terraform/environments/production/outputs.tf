@@ -28,3 +28,8 @@ output "application_insights_connection_string" {
   value       = module.telemetry_prod.application_insights_connection_string
   sensitive   = true
 }
+
+output "production_telemetry_status" {
+  description = "Production telemetry deployment verification identifier."
+  value       = module.telemetry_prod.validation_id
+}
