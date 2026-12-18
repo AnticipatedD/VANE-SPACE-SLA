@@ -1,6 +1,10 @@
 # VANE-SPACE-SLA (v1.0) 🛰️
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/fastapi/fastapi?utm_source=readme&utm_medium=badge)
+
 **Mission-Critical AI Assurance & Deterministic Zero-Trust Telemetry Engine**
+
+[![Architecture diagram of fastapi/fastapi](https://gitdiagram.com/fastapi/fastapi/diagram.png)](https://gitdiagram.com/fastapi/fastapi?utm_source=readme&utm_medium=picture)
 
 ---
 
